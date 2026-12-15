@@ -78,7 +78,7 @@
 <header>
   <h1>Eve — Privacy Policy</h1>
   <p class="lede">The short version: your private companion journey stays on your iPhone unless you explicitly protect it. Your EVE social account is separate and can be recovered with Sign in with Apple.</p>
-  <p class="meta">Last updated: December 8, 2026</p>
+  <p class="meta">Last updated: December 14, 2026</p>
 </header>
 
 <div class="summary">
@@ -90,7 +90,7 @@
 
 <h2>2. AI choices</h2>
 <p>Eve’s companion relationship layer, safety routing, memory, and device-action approvals operate on your iPhone without requiring a separate model download. On supported devices, Eve may use Apple’s on-device intelligence for language generation. You can also choose an optional compatible model from Eve’s private model library; once downloaded, that model runs on your iPhone.</p>
-<p>Frontier intelligence and live web is not offered for purchase to ordinary users in Eve 1.0. If an authorized account explicitly enables that separate route, Eve sends <strong>the current, explicit web-search question and nothing else</strong> through Eve’s authenticated Supabase Edge Function to OpenAI. Eve does not include recent turns, identity, name, handle, profile, purpose, strengths, goals, memories, Health data, Calendar events, faith or cultural notes, social feed, or location with the request. A pseudonymous safety identifier may accompany it, and Eve requests that the model API not store the response.</p>
+<p>Eve does not send your conversations, memories, or any other personal data to a third-party AI service. You can see this in the app under AI and your data. If a later version adds a feature that uses one, Eve will name the service, say exactly what would be sent, and ask your permission in the app before anything is sent, and this policy will be updated first.</p>
 <p>If you choose to download an optional model, your iPhone downloads those files directly from the third-party host that publishes them. That host can see your device’s network request for the files, the same as any download. Your conversations, memories, and personal context are never sent there. Chat scrollback and Eve’s growth memories remain stored locally, and you can clear the conversation or delete memories at any time.</p>
 <p>Eve also uses Apple’s on-device NaturalLanguage framework to help recognize language that may indicate you’re in distress, so it can point you to real support resources. This analysis runs entirely on your device before any model route and is not stored separately from the message itself.</p>
 
@@ -150,7 +150,7 @@
 <p>If iCloud Drive or Keychain is unavailable during Apple account recovery, Eve keeps the social account usable but marks the old private journey as waiting for iCloud. It does not generate a replacement key or upload a fresh backup over the protected journey.</p>
 
 <h2>13. What we don’t do</h2>
-<p>We don’t sell your data. We don’t show ads. We don’t use App Tracking Transparency because we don’t track you across other apps or websites, and we don’t share your data with data brokers or advertising networks. Your private mood history, check-in notes, and durable memories stay on your device. Private companion chat stays on-device unless you explicitly enable Frontier, in which case only the bounded request described above leaves the device. Only content you explicitly choose to share enters a social audience. Words you use to tune your feed, such as asking for more of a topic, stay on this iPhone and are not sent with lookups or Feed Agent requests.</p>
+<p>We don’t sell your data. We don’t show ads. We don’t use App Tracking Transparency because we don’t track you across other apps or websites, and we don’t share your data with data brokers or advertising networks. Your private mood history, check-in notes, and durable memories stay on your device. Private companion chat stays on your device and is never sent to an AI service. Only content you explicitly choose to share enters a social audience. Words you use to tune your feed, such as asking for more of a topic, stay on this iPhone and are not sent with lookups or Feed Agent requests.</p>
 
 <h2>14. What others in the app can see</h2>
 <p>Your public profile link can show your name, handle, join date, and public profile fields. New accounts are private by default. Public-account posts can be viewed by other EVE users; private-account posts require the relationship level shown in the app. Check-ins stay private by default. If you explicitly share vibe and charge with circles, joined circles receive only that coarse signal. You separately control charge, friends, replies, AI-companion links, and media visibility. Your charge and mood appear on a post or reply only when you turn on Show my charge for it. See translation uses the translation built into iOS; Eve does not send the post anywhere to translate it.</p>
@@ -160,7 +160,7 @@
 <p>When your account sees someone else&#39;s public post, Eve&#39;s service records that view once, so the author can see how many people saw it. Authors see the number, never who.</p>
 
 <h2>15. Purchases</h2>
-<p>Eve 1.0 does not sell anything. The Amplify sheet may name Spark, Flux, Eve+, and Frontier. Checkout is locked, so none of those can be bought, and Frontier is not a live route. Amplify Studio is locked for now. Planning with a friend, your private companion, the feed, circles, and messages do not require a purchase. If a later version sells a move through Apple In-App Purchase, this policy will be updated before that sale. Eve will not receive your card number or billing address from Apple.</p>
+<p>Eve 1.0 does not sell anything. The Amplify sheet may name Spark, Flux, Eve+, and Frontier. Checkout is locked, so none of those can be bought. Amplify Studio is locked for now. Planning with a friend, your private companion, the feed, circles, and messages do not require a purchase. If a later version sells a move through Apple In-App Purchase, this policy will be updated before that sale. Eve will not receive your card number or billing address from Apple.</p>
 
 <h2>16. Deleting your data</h2>
 <p><strong>Settings → Account → Delete account</strong> first requests deletion of the authenticated Supabase account and its EVE social data, then permanently erases the local journey and media. If cloud deletion cannot be confirmed, Eve leaves local credentials and data intact so you can retry. If private journey recovery was enabled, Eve also removes the encrypted iCloud backup and recovery credentials. The iCloud memory file is erased on Delete account, Reset journey, and a new journey. Reset never announces anything. Deleting the app without this option may leave a cloud account or encrypted iCloud backup in place. Deleting your account also removes your posts, comments, stories, strike records, and the photos and videos you sent in chats.</p>
